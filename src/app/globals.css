@@ -1,10 +1,13 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
+/* Set all backgrounds to white and text to dark */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #ffffff;      /* White background */
+  --foreground: #111827;      /* Dark text color */
 }
 
+/* Inline theme (optional) */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -12,13 +15,15 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Remove dark mode background override */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;   /* Keep white background even in dark mode */
+    --foreground: #111827;   /* Dark text for readability */
   }
 }
 
+/* Apply globally */
 body {
   background: var(--background);
   color: var(--foreground);
