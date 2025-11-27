@@ -22,12 +22,7 @@ const HeroBanner = () => {
           >
             Explore Events
           </Link>
-          <Link
-            href="/contact"
-            className="bg-gray-100 text-blue-600 px-6 py-3 rounded-lg font-semibold shadow-lg hover:bg-gray-200 transition"
-          >
-            Contact Us
-          </Link>
+         
         </div>
       </div>
     </div>

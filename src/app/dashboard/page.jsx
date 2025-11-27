@@ -91,7 +91,7 @@ export default function Dashboard() {
                       View
                     </Link>
                     <Link
-                      href={`/manage-events/edit/${event._id}`}
+                      href={`/manage-events/${event._id}`}
                       className="px-3 py-1 bg-yellow-500 text-white rounded hover:bg-yellow-600 transition"
                     >
                       Edit

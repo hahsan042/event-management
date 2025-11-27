@@ -10,7 +10,7 @@ const HomeEvents = ({ limit = 6 }) => {
   useEffect(() => {
     const fetchEvents = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/events"); // fetch all events
+        const res = await fetch("https://event-management-six-beta.vercel.app/api/events"); // fetch all events
         const data = await res.json();
 
         // Sort by priority descending then date ascending
